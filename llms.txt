@@ -5,6 +5,7 @@
 
 - [Huh](https://thuhtest.github.io/blog2/blog/huh/)
 - [\[MCP test\] Winter route: Birch forest](https://thuhtest.github.io/blog2/blog/mcp-test-winter-route-birch-forest/): Birch forest: easy 5 km winter route, about 1.5 hours.
+- [\[MCP test\] Winter route: Canyon rim](https://thuhtest.github.io/blog2/blog/mcp-test-winter-route-canyon-rim/): Canyon rim: hard 10 km winter route, about 4 hours.
 - [\[MCP test\] Winter route: Frozen falls](https://thuhtest.github.io/blog2/blog/mcp-test-winter-route-frozen-falls/): Frozen falls: moderate 7 km winter route, about 2.5 hours.
 - [\[MCP test\] Winter route: Hilltop chapel](https://thuhtest.github.io/blog2/blog/mcp-test-winter-route-hilltop-chapel/): Hilltop chapel: moderate 6 km winter route, about 2.5 hours.
 - [\[MCP test\] Winter route: Lakeside loop](https://thuhtest.github.io/blog2/blog/mcp-test-winter-route-lakeside-loop/): Lakeside loop: easy 5 km winter route, about 1.5 hours.
