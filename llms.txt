@@ -4,6 +4,7 @@
 ## blog2
 
 - [Huh](https://thuhtest.github.io/blog2/blog/huh/)
+- [\[MCP test\] Winter route: Birch forest](https://thuhtest.github.io/blog2/blog/mcp-test-winter-route-birch-forest/): Birch forest: easy 5 km winter route, about 1.5 hours.
 - [\[MCP test\] Winter route: Frozen falls](https://thuhtest.github.io/blog2/blog/mcp-test-winter-route-frozen-falls/): Frozen falls: moderate 7 km winter route, about 2.5 hours.
 - [\[MCP test\] Winter route: Lakeside loop](https://thuhtest.github.io/blog2/blog/mcp-test-winter-route-lakeside-loop/): Lakeside loop: easy 5 km winter route, about 1.5 hours.
 - [\[MCP test\] Winter route: Old mill trail](https://thuhtest.github.io/blog2/blog/mcp-test-winter-route-old-mill-trail/): Old mill trail: easy 4 km winter route, about 1.5 hours.
