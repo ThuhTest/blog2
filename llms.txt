@@ -8,6 +8,7 @@
 - [\[MCP test\] Winter route: Frozen falls](https://thuhtest.github.io/blog2/blog/mcp-test-winter-route-frozen-falls/): Frozen falls: moderate 7 km winter route, about 2.5 hours.
 - [\[MCP test\] Winter route: Hilltop chapel](https://thuhtest.github.io/blog2/blog/mcp-test-winter-route-hilltop-chapel/): Hilltop chapel: moderate 6 km winter route, about 2.5 hours.
 - [\[MCP test\] Winter route: Lakeside loop](https://thuhtest.github.io/blog2/blog/mcp-test-winter-route-lakeside-loop/): Lakeside loop: easy 5 km winter route, about 1.5 hours.
+- [\[MCP test\] Winter route: Meadow circuit](https://thuhtest.github.io/blog2/blog/mcp-test-winter-route-meadow-circuit/): Meadow circuit: easy 3 km winter route, about 1 hour.
 - [\[MCP test\] Winter route: Old mill trail](https://thuhtest.github.io/blog2/blog/mcp-test-winter-route-old-mill-trail/): Old mill trail: easy 4 km winter route, about 1.5 hours.
 - [\[MCP test\] Winter route: Pine ridge](https://thuhtest.github.io/blog2/blog/mcp-test-winter-route-pine-ridge/): Pine ridge: moderate 8 km winter route, about 3 hours.
 - [\[MCP test\] Winter route: River valley](https://thuhtest.github.io/blog2/blog/mcp-test-winter-route-river-valley/): River valley: easy 6 km winter route, about 2 hours.
